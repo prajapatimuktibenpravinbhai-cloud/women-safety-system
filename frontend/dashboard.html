@@ -1,0 +1,1008 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SheSafe | Dashboard</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- LOCATION PERMISSION POPUP -->
+    <div class="location-overlay" id="locationPopup">
+
+        <div class="location-modal">
+
+            <div class="location-icon">
+                <i class="fas fa-location-dot"></i>
+            </div>
+
+            <h2>Enable Your Location</h2>
+
+            <p>
+                SheSafe needs your location to find nearby
+                hospitals, police stations and emergency services.
+            </p>
+
+            <button id="allowLocationBtn" class="allow-btn">
+                Allow Location
+            </button>
+
+            <button id="laterLocationBtn" class="later-btn">
+                Maybe Later
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <div class="dashboard">
+
+        <!-- DRAWER OVERLAY -->
+        <div class="drawer-overlay" id="drawerOverlay"></div>
+
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar" id="sidebar">
+
+            <div class="brand">
+
+                <div class="brand-icon">✦</div>
+
+                <span>She<span>Safe</span></span>
+
+            </div>
+
+
+            <p class="menu-label">MAIN MENU</p>
+
+            <nav>
+
+                <a href="#" class="nav-link active" data-section="home">
+                    ⌂ Dashboard
+                </a>
+
+                <a href="#" class="nav-link" data-section="profile">
+                    ♙ My Profile
+                </a>
+
+                <a href="#" class="nav-link" data-section="contacts">
+                    ♧ Trusted Contacts
+                </a>
+
+                <a href="#" class="nav-link" data-section="safety">
+                    ✧ Safety Tips
+                </a>
+
+                <a href="#" class="nav-link" data-section="rights">
+                    ▤ Women Rights
+                </a>
+
+                <a href="#" class="nav-link" data-section="nearby">
+                    ⌖ Nearby Help
+                </a>
+
+                <a href="#" class="nav-link" data-section="notifications">
+                    ♢ Notifications
+                </a>
+
+            </nav>
+
+
+            <p class="menu-label">OTHER</p>
+
+            <nav>
+
+                <a href="#" class="nav-link" data-section="emergency">
+                    ✚ Emergency Help
+                </a>
+
+                <a href="#" class="nav-link" data-section="settings">
+                    ⚙ Settings
+                </a>
+
+            </nav>
+
+
+            <div class="sidebar-bottom">
+
+                <div class="support-card">
+
+                    <div>♡</div>
+
+                    <h4>You are not alone!</h4>
+
+                    <p>Your safety and confidence matter.</p>
+
+                </div>
+
+                <button class="logout-btn" id="logoutBtn">
+                    ↪ Logout
+                </button>
+
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+
+            <!-- TOPBAR -->
+            <header class="topbar">
+
+                <div class="topbar-heading">
+
+                    <div class="app-title-row">
+
+                        <button
+                            class="menu-toggle"
+                            id="menuToggle"
+                            type="button"
+                            aria-label="Open navigation menu"
+                            aria-controls="sidebar"
+                            aria-expanded="false">
+
+                            ☰
+
+                        </button>
+
+                        <span class="topbar-app-name">
+                            She<span>Safe</span>
+                        </span>
+
+                    </div>
+
+                    <p class="small-text">
+                        WELCOME TO SHESAFE
+                    </p>
+
+                    <h3>Dashboard</h3>
+
+                </div>
+
+
+                <div class="top-actions">
+
+                    <button class="icon-btn" id="notificationBtn">
+                        ♢
+                    </button>
+
+                    <div class="user-info">
+
+                        <div class="avatar">U</div>
+
+                        <div>
+
+                            <h3 id="headerUserName">User</h3>
+
+                            <small>Member</small>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+
+
+            <!-- HOME DASHBOARD -->
+            <section class="page-section active" id="home">
+
+
+                <!-- BIG ROUND SOS BUTTON -->
+                <div class="sos-quick-access">
+
+                    <a
+                        href="tel:112"
+                        class="sos-round-button"
+                        aria-label="Call emergency number 112">
+
+                        <span class="sos-round-icon">
+                            SOS
+                        </span>
+
+                    </a>
+
+
+                    <p>Tap for Emergency Help</p>
+
+                </div>
+
+
+
+                <!-- WELCOME CARD -->
+                <div class="welcome-card">
+
+                    <div class="welcome-content">
+
+                        <span class="welcome-tag">
+                            YOUR SAFETY SPACE
+                        </span>
+
+                        <h1>
+
+                            Welcome Back,<br>
+
+                            <span id="topUserName">User</span>
+
+                        </h1>
+
+                        <p>
+                            Stay informed, stay confident and take control of your safety.
+                        </p>
+
+                        <button class="primary-btn" data-go="safety">
+
+                            Explore Safety Tips →
+
+                        </button>
+
+                    </div>
+
+                    <div class="welcome-art">🛡️</div>
+
+                </div>
+
+
+
+                <!-- QUICK ACCESS -->
+                <div class="section-heading">
+
+                    <div>
+
+                        <h2>Your Quick Access</h2>
+
+                        <p>Everything you need in one place.</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="quick-grid">
+
+
+                    <div class="quick-card" data-go="profile">
+
+                        <div class="card-icon purple">♙</div>
+
+                        <h3>My Profile</h3>
+
+                        <p>Manage your personal information.</p>
+
+                        <span>View Profile →</span>
+
+                    </div>
+
+
+                    <div class="quick-card" data-go="contacts">
+
+                        <div class="card-icon pink">♧</div>
+
+                        <h3>Trusted Contacts</h3>
+
+                        <p>Manage your trusted people.</p>
+
+                        <span>Manage Contacts →</span>
+
+                    </div>
+
+
+                    <div class="quick-card" data-go="safety">
+
+                        <div class="card-icon lavender">✧</div>
+
+                        <h3>Safety Tips</h3>
+
+                        <p>Learn everyday safety tips.</p>
+
+                        <span>Explore Tips →</span>
+
+                    </div>
+
+
+                    <div class="quick-card" data-go="rights">
+
+                        <div class="card-icon peach">▤</div>
+
+                        <h3>Women Rights</h3>
+
+                        <p>Know your rights and awareness.</p>
+
+                        <span>Read More →</span>
+
+                    </div>
+
+
+                    <div class="quick-card" data-go="nearby">
+
+                        <div class="card-icon blue">⌖</div>
+
+                        <h3>Nearby Help</h3>
+
+                        <p>Find nearby support services.</p>
+
+                        <span>Find Help →</span>
+
+                    </div>
+
+
+                    <div class="quick-card" data-go="notifications">
+
+                        <div class="card-icon yellow">♢</div>
+
+                        <h3>Notifications</h3>
+
+                        <p>Check important updates.</p>
+
+                        <span>View Updates →</span>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- BOTTOM INFORMATION -->
+                <div class="bottom-grid">
+
+
+                    <div class="info-card">
+
+                        <h3>Daily Safety Reminder ✨</h3>
+
+                        <p>
+                            Keep your trusted contacts updated and share important travel plans with someone you trust.
+                        </p>
+
+                    </div>
+
+
+                    <div class="emergency-card">
+
+                        <div>
+
+                            <h3>Need Emergency Help?</h3>
+
+                            <p>India Emergency Number</p>
+
+                        </div>
+
+                        <a href="tel:112" class="emergency-btn">
+                            Call 112
+                        </a>
+
+                    </div>
+
+
+                </div>
+
+            </section>
+
+
+
+            <!-- PROFILE -->
+            <section class="page-section" id="profile">
+
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <h2>My Profile</h2>
+
+                        <p>Manage your account information.</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="content-card profile-card">
+
+                    <div class="profile-avatar">U</div>
+
+                    <h3 id="profileName">User</h3>
+
+                    <p>SheSafe Member</p>
+
+
+                    <div class="profile-details">
+
+                        <div>
+
+                            <span>Full Name</span>
+
+                            <strong id="detailName">Not added</strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>Phone Number</span>
+
+                            <strong id="detailPhone">Not added</strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <p class="note">
+
+                        Your profile information will be connected to the database later.
+
+                    </p>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- TRUSTED CONTACTS -->
+            <section class="page-section" id="contacts">
+
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <h2>Trusted Contacts</h2>
+
+                        <p>
+                            People you trust and can contact when needed.
+                        </p>
+
+                    </div>
+
+
+                    <button class="primary-btn" id="addContactBtn">
+
+                        + Add Contact
+
+                    </button>
+
+                </div>
+
+
+                <div class="content-card">
+
+
+                    <form id="contactForm" class="contact-form hidden">
+
+                        <h3>Add New Contact</h3>
+
+
+                        <input
+                            type="text"
+                            id="contactName"
+                            placeholder="Contact Name"
+                            required>
+
+
+                        <input
+                            type="tel"
+                            id="contactPhone"
+                            placeholder="Phone Number"
+                            required>
+
+
+                        <button type="submit" class="primary-btn">
+
+                            Save Contact
+
+                        </button>
+
+                    </form>
+
+
+                    <div id="contactList" class="contact-list"></div>
+
+
+                </div>
+
+            </section>
+
+
+
+            <!-- SAFETY TIPS -->
+            <section class="page-section" id="safety">
+
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <h2>Safety Tips</h2>
+
+                        <p>
+                            Small precautions can help you stay prepared.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="tips-grid">
+
+
+                    <div class="content-card">
+
+                        <div class="card-icon purple">🚶</div>
+
+                        <h3>Personal Safety</h3>
+
+                        <p>
+                            Stay aware of your surroundings and seek help from someone you trust whenever needed.
+                        </p>
+
+                    </div>
+
+
+                    <div class="content-card">
+
+                        <div class="card-icon pink">🚕</div>
+
+                        <h3>Travel Safety</h3>
+
+                        <p>
+                            Plan your journey and share your travel plans with a trusted person.
+                        </p>
+
+                    </div>
+
+
+                    <div class="content-card">
+
+                        <div class="card-icon blue">🔒</div>
+
+                        <h3>Online Safety</h3>
+
+                        <p>
+                            Keep personal information private and never share OTPs or passwords.
+                        </p>
+
+                    </div>
+
+
+                    <div class="content-card">
+
+                        <div class="card-icon peach">📱</div>
+
+                        <h3>Emergency Preparedness</h3>
+
+                        <p>
+                            Know important emergency numbers and keep contact details accessible.
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+            </section>
+
+
+
+            <!-- WOMEN RIGHTS -->
+            <section class="page-section" id="rights">
+
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <h2>Women Rights & Awareness</h2>
+
+                        <p>
+                            Knowledge helps you understand your rights.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="rights-list">
+
+
+                    <div class="content-card">
+
+                        <div class="card-icon purple">⚖</div>
+
+                        <h3>Right to Equality</h3>
+
+                        <p>
+                            Learn about constitutional equality and protection against discrimination.
+                        </p>
+
+                    </div>
+
+
+                    <div class="content-card">
+
+                        <div class="card-icon pink">🛡</div>
+
+                        <h3>Protection Against Harassment</h3>
+
+                        <p>
+                            Understand legal protections and complaint mechanisms.
+                        </p>
+
+                    </div>
+
+
+                    <div class="content-card">
+
+                        <div class="card-icon blue">📚</div>
+
+                        <h3>Right to Education</h3>
+
+                        <p>
+                            Explore educational opportunities and equal access to learning.
+                        </p>
+
+                    </div>
+
+
+                    <div class="content-card">
+
+                        <div class="card-icon peach">💼</div>
+
+                        <h3>Workplace Rights</h3>
+
+                        <p>
+                            Learn about workplace safety, dignity and legal protections.
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+            </section>
+
+
+
+            <!-- NEARBY HELP -->
+            <section class="page-section" id="nearby">
+
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <h2>Nearby Help</h2>
+
+                        <p>
+                            Find support services around your location.
+                        </p>
+
+                    </div>
+
+
+                    <button
+                        class="primary-btn"
+                        id="enableLocationHelpBtn"
+                        type="button">
+
+                        Enable Location
+
+                    </button>
+
+                </div>
+
+
+                <div class="help-grid">
+
+
+                    <div class="content-card">
+
+                        <div class="card-icon purple">🚔</div>
+
+                        <h3>Police Station</h3>
+
+                        <p>Find a nearby police station.</p>
+
+
+                        <a
+                            target="_blank"
+                            rel="noopener"
+                            href="https://www.google.com/maps/search/police+station+near+me">
+
+                            Find on Maps →
+
+                        </a>
+
+                    </div>
+
+
+                    <div class="content-card">
+
+                        <div class="card-icon pink">🏥</div>
+
+                        <h3>Hospital</h3>
+
+                        <p>Find nearby hospitals.</p>
+
+
+                        <a
+                            target="_blank"
+                            rel="noopener"
+                            href="https://www.google.com/maps/search/hospital+near+me">
+
+                            Find on Maps →
+
+                        </a>
+
+                    </div>
+
+
+                    <div class="content-card">
+
+                        <div class="card-icon blue">🏢</div>
+
+                        <h3>Women Support Services</h3>
+
+                        <p>Find nearby support organisations.</p>
+
+
+                        <a
+                            target="_blank"
+                            rel="noopener"
+                            href="https://www.google.com/maps/search/women+help+centre+near+me">
+
+                            Find on Maps →
+
+                        </a>
+
+                    </div>
+
+
+                </div>
+
+            </section>
+
+
+
+            <!-- NOTIFICATIONS -->
+            <section class="page-section" id="notifications">
+
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <h2>Notifications</h2>
+
+                        <p>Important information and updates.</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="content-card">
+
+
+                    <div class="notification-item">
+
+                        <span class="notification-icon">🛡</span>
+
+                        <div>
+
+                            <h3>Welcome to SheSafe!</h3>
+
+                            <p>
+                                Your personal safety space is ready.
+                            </p>
+
+                            <small>Welcome Message</small>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="notification-item">
+
+                        <span class="notification-icon">♡</span>
+
+                        <div>
+
+                            <h3>Stay Prepared</h3>
+
+                            <p>
+                                Keep your trusted contact information updated.
+                            </p>
+
+                            <small>Safety Reminder</small>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+            </section>
+
+
+
+            <!-- EMERGENCY HELP -->
+            <section class="page-section" id="emergency">
+
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <h2>Emergency Help</h2>
+
+                        <p>
+                            Quick access to emergency assistance.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="content-card emergency-page">
+
+
+                    <div class="emergency-symbol">!</div>
+
+
+                    <h2>Are You in an Emergency?</h2>
+
+
+                    <p>
+                        For immediate assistance in India, contact the emergency response service.
+                    </p>
+
+
+                    <a href="tel:112" class="emergency-btn large">
+
+                        Call Emergency 112
+
+                    </a>
+
+
+                    <p class="note">
+
+                        This button starts a phone call. It does not automatically share your location.
+
+                    </p>
+
+
+                </div>
+
+            </section>
+
+
+
+            <!-- SETTINGS -->
+            <section class="page-section" id="settings">
+
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <h2>Settings</h2>
+
+                        <p>Manage your account preferences.</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="content-card">
+
+
+                    <div class="setting-row">
+
+                        <div>
+
+                            <h3>Account Information</h3>
+
+                            <p>View your profile details.</p>
+
+                        </div>
+
+
+                        <button class="secondary-btn" data-go="profile">
+
+                            View Profile
+
+                        </button>
+
+                    </div>
+
+
+
+                    <div class="setting-row">
+
+                        <div>
+
+                            <h3>Trusted Contacts</h3>
+
+                            <p>Manage your saved contacts.</p>
+
+                        </div>
+
+
+                        <button class="secondary-btn" data-go="contacts">
+
+                            Manage
+
+                        </button>
+
+                    </div>
+
+
+
+                    <div class="setting-row">
+
+                        <div>
+
+                            <h3>Logout</h3>
+
+                            <p>Sign out of your account.</p>
+
+                        </div>
+
+
+                        <button class="logout-action" id="settingsLogout">
+
+                            Logout
+
+                        </button>
+
+                    </div>
+
+
+                </div>
+
+            </section>
+
+
+
+            <!-- FOOTER -->
+            <footer>
+
+                © 2026 SheSafe. Your Safety, Our Priority. ♡
+
+            </footer>
+
+
+        </main>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="dashboard.js"></script>
+
+</body>
+
+</html>

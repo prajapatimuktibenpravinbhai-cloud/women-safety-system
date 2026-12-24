@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Safety Resources | Woman Safety</title>
+
+    <link rel="stylesheet" href="safety-resources.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="header">
+
+        <div class="logo">
+            She<span>Shied</span>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="safety-tips.html">Safety Tips</a>
+            <a href="women-right.html">Women Rights</a>
+            <a href="safety-resources.html" class="active">Resources</a>
+            <a href="safety-guides.html">Safety Guides</a>
+        </nav>
+
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <h1>Safety Resources</h1>
+
+        <p>
+            Find important emergency contacts, support services
+            and useful resources for women’s safety.
+        </p>
+
+    </section>
+
+
+    <!-- Resources Section -->
+    <section class="resources-section">
+
+        <h2>Important Safety Resources</h2>
+
+        <p class="intro">
+            Keep these resources available so you know where
+            to seek help or information when you need it.
+        </p>
+
+
+        <div class="resources-container">
+
+
+            <!-- Resource 1 -->
+            <div class="resource-card">
+
+                <div class="icon">🚨</div>
+
+                <h3>Emergency Numbers</h3>
+
+                <p>
+                    Important emergency numbers for immediate
+                    assistance in different situations.
+                </p>
+
+                <button  onclick="window.location.href='emergency.html'">
+                    View Numbers
+                </button>
+
+                <div id="emergency" class="extra-info">
+                    <strong>112</strong> - Emergency<br>
+                    <strong>108</strong> - Ambulance<br>
+                    <strong>101</strong> - Fire & Rescue<br>
+                    <strong>1098</strong> - Child Helpline
+                </div>
+
+            </div>
+
+
+            <!-- Resource 2 -->
+            <div class="resource-card">
+
+                <div class="icon">👮</div>
+
+                <h3>Police Assistance</h3>
+
+                <p>
+                    Information about contacting police and
+                    seeking assistance when required.
+                </p>
+
+                <button onclick="showResource('police')">
+                    Learn More
+                </button>
+
+                <div id="police" class="extra-info">
+                    For emergencies, contact the appropriate
+                    emergency service. For non-emergency matters,
+                    contact your local police station.
+                </div>
+
+            </div>
+
+
+            <!-- Resource 3 -->
+            <div class="resource-card">
+
+                <div class="icon">🚑</div>
+
+                <h3>Medical Help</h3>
+
+                <p>
+                    Access emergency medical assistance when
+                    immediate healthcare is required.
+                </p>
+
+                <button onclick="showResource('medical')">
+                    Learn More
+                </button>
+
+                <div id="medical" class="extra-info">
+                    For urgent medical situations, contact
+                    emergency medical services or visit
+                    the nearest appropriate healthcare facility.
+                </div>
+
+            </div>
+
+
+            <!-- Resource 4 -->
+            <div class="resource-card">
+
+                <div class="icon">⚖️</div>
+
+                <h3>Legal Aid</h3>
+
+                <p>
+                    Find information about legal assistance
+                    and support services.
+                </p>
+
+                <button onclick="showResource('legal')">
+                    Learn More
+                </button>
+
+                <div id="legal" class="extra-info">
+                    Eligible people may seek assistance through
+                    legal aid services and appropriate legal
+                    support organisations.
+                </div>
+
+            </div>
+
+
+            <!-- Resource 5 -->
+            <div class="resource-card">
+
+                <div class="icon">💻</div>
+
+                <h3>Cyber Safety</h3>
+
+                <p>
+                    Get information about staying safe from
+                    online threats and cyber-related problems.
+                </p>
+
+                <button onclick="showResource('cyber')">
+                    Learn More
+                </button>
+
+                <div id="cyber" class="extra-info">
+                    Protect your passwords and personal information.
+                    Avoid sharing OTPs and report suspicious online
+                    activity through appropriate official channels.
+                </div>
+
+            </div>
+
+
+            <!-- Resource 6 -->
+            <div class="resource-card">
+
+                <div class="icon">👩‍⚕️</div>
+
+                <h3>Women Support Services</h3>
+
+                <p>
+                    Information about support services available
+                    for women who need assistance.
+                </p>
+
+                <button onclick="showResource('support')">
+                    Learn More
+                </button>
+
+                <div id="support" class="extra-info">
+                    Depending on the situation, support may include
+                    legal, medical, counselling or protection services.
+                </div>
+
+            </div>
+
+
+            <!-- Resource 7 -->
+            <div class="resource-card">
+
+                <div class="icon">📍</div>
+
+                <h3>Nearby Help</h3>
+
+                <p>
+                    Find useful nearby services such as hospitals,
+                    police stations and other support facilities.
+                </p>
+
+                <button onclick="showResource('nearby')">
+                    Find Help
+                </button>
+
+                <div id="nearby" class="extra-info">
+                    Use trusted map services to locate nearby
+                    hospitals, police stations and other relevant
+                    support facilities.
+                </div>
+
+            </div>
+
+
+            <!-- Resource 8 -->
+            <div class="resource-card">
+
+                <div class="icon">📞</div>
+
+                <h3>Women Helpline</h3>
+
+                <p>
+                    Access information about helplines that
+                    provide support to women.
+                </p>
+
+                <button onclick="showResource('helpline')">
+                    Learn More
+                </button>
+
+                <div id="helpline" class="extra-info">
+                    Women Helpline: <strong>181</strong><br>
+                    Use official sources to verify current
+                    helpline information.
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Important Note -->
+    <section class="note">
+
+        <h2>Important</h2>
+
+        <p>
+            Emergency numbers and support services can vary by
+            location and may change over time. Always verify
+            important contact information through official sources.
+        </p>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 Woman Safety. Stay Safe • Stay Aware.
+        </p>
+
+    </footer>
+
+
+    <script>
+function showResource(id) {
+
+    let resource = document.getElementById(id);
+
+    if (resource.style.display === "block") {
+
+        resource.style.display = "none";
+
+    } else {
+
+        resource.style.display = "block";
+    }
+}
+
+    </script>
+
+</body>
+</html>
