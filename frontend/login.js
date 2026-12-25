@@ -110,8 +110,6 @@ loginForm.addEventListener("submit", function (event) {
 
     const password = document.getElementById("password").value;
 
-    const aadhaar = document.getElementById("aadhaar").value.trim();
-
 
     // Error elements
 
@@ -119,15 +117,11 @@ loginForm.addEventListener("submit", function (event) {
 
     const passwordError = document.getElementById("passwordError");
 
-    const aadhaarError = document.getElementById("aadhaarError");
-
 
     // Clear errors
 
     phoneError.textContent = "";
     passwordError.textContent = "";
-    aadhaarError.textContent = "";
-
     let isValid = true;
 
 
@@ -163,22 +157,6 @@ loginForm.addEventListener("submit", function (event) {
 
     }
 
-
-    // AADHAAR LAST FOUR DIGITS VALIDATION
-
-    if (aadhaar !== "" && !/^[0-9]{4}$/.test(aadhaar)) {
-
-        aadhaarError.textContent =
-            "Please enter exactly 4 digits.";
-
-        isValid = false;
-
-    }
-
-
-    if (!isValid) {
-        return;
-    }
 
 
     // REGISTERED DATA

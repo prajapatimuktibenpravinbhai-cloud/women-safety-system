@@ -131,3 +131,91 @@ registerForm.addEventListener("submit", function (event) {
     }
 
 });
+
+
+// Camera elements
+const video = document.getElementById("cameraPreview");
+const canvas = document.getElementById("photoCanvas");
+const photoPreview = document.getElementById("photoPreview");
+
+const startCamera = document.getElementById("startCamera");
+const capturePhoto = document.getElementById("capturePhoto");
+
+const cameraMessage = document.getElementById("cameraMessage");
+const cameraError = document.getElementById("cameraError");
+
+let cameraStream = null;
+let capturedPhoto = null;
+
+
+// OPEN CAMERA
+
+startCamera.addEventListener("click", async function () {
+
+    cameraError.textContent = "";
+
+    try {
+
+        cameraStream = await navigator.mediaDevices.getUserMedia({
+            video: {
+                facingMode: "user"
+            },
+            audio: false
+        });
+
+        video.srcObject = cameraStream;
+
+        video.hidden = false;
+        photoPreview.hidden = true;
+        cameraMessage.hidden = true;
+
+        capturePhoto.disabled = false;
+
+    } catch (error) {
+
+        cameraError.textContent =
+            "Camera permission denied or camera unavailable.";
+
+    }
+
+});
+
+
+// CAPTURE PHOTO
+
+capturePhoto.addEventListener("click", function () {
+
+    if (!cameraStream) {
+        return;
+    }
+
+    canvas.width = video.videoWidth;
+    canvas.height = video.videoHeight;
+
+    const context = canvas.getContext("2d");
+
+    context.drawImage(
+        video,
+        0,
+        0,
+        canvas.width,
+        canvas.height
+    );
+
+    capturedPhoto = canvas.toDataURL("image/jpeg");
+
+    photoPreview.src = capturedPhoto;
+
+    photoPreview.hidden = false;
+    video.hidden = true;
+
+    cameraMessage.hidden = true;
+
+    // Stop camera
+    cameraStream.getTracks().forEach(track => track.stop());
+
+    cameraStream = null;
+
+    capturePhoto.disabled = true;
+
+});

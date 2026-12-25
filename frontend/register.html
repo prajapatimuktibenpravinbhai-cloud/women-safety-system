@@ -93,6 +93,7 @@
                         type="text"
                         id="name"
                         placeholder="Enter your full name"
+                        required
                     >
 
                     <small id="nameError"></small>
@@ -110,11 +111,41 @@
                         id="phone"
                         placeholder="Enter 10-digit phone number"
                         maxlength="10"
+                        required
                     >
 
                     <small id="phoneError"></small>
 
                 </div>
+
+
+<!-- GENDER -->
+<div class="input-group">
+
+    <label>Gender</label>
+
+    <div class="gender-options">
+
+        <label>
+            <input type="radio" name="gender" value="Woman" required>
+            Woman
+        </label>
+
+        <label>
+            <input type="radio" name="gender" value="Man">
+            Man
+        </label>
+
+        <label>
+            <input type="radio" name="gender" value="Other">
+            Other
+        </label>
+
+    </div>
+
+    <small id="genderError"></small>
+
+</div>
 
 
                 <!-- PASSWORD -->
@@ -126,6 +157,7 @@
                         type="password"
                         id="password"
                         placeholder="Create a password"
+                        required
                     >
 
                     <small id="passwordError"></small>
@@ -144,9 +176,40 @@
                         type="password"
                         id="confirmPassword"
                         placeholder="Confirm your password"
+                        required
                     >
 
                     <small id="confirmPasswordError"></small>
+
+                </div>
+
+                <!-- LIVE PHOTO -->
+                <div class="input-group">
+
+                    <label>Live Photo </label>
+
+                    <div class="camera-box">
+
+                        <video id="cameraPreview" autoplay playsinline  hidden> </video>
+
+                        <img id="photoPreview" alt="Captured live photo" hidden >
+
+                        <canvas id="photoCanvas" hidden></canvas>
+
+                        <p id="cameraMessage">📷 Capture your live photo </p>
+
+                    </div>
+
+                    <div class="camera-buttons">
+
+                        <button type="button" id="startCamera" class="camera-button"> Open Camera </button>
+
+                        <button type="button" id="capturePhoto"  class="camera-button" disabled>
+                            Capture Photo  </button>
+
+                    </div>
+
+                    <small id="cameraError"></small>
 
                 </div>
 
@@ -155,7 +218,7 @@
                 <div class="terms">
 
                     <label>
-                        <input type="checkbox" id="terms">
+                        <input type="checkbox" id="terms" required>
 
                         I agree to the
                         <a href="#">Terms & Privacy Policy</a>
