@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login - SheSafe</title>
+    <link rel="stylesheet" href="login.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="login-page">
+
+    <!-- LEFT SIDE -->
+    <div class="login-info">
+
+        <a href="index.html" class="logo">
+            <span>✦</span> SheShied
+        </a>
+
+        <div class="info-content">
+
+            <p class="label">WELCOME BACK</p>
+
+            <h1>
+                Your Safety.<br>
+                <span>Your Strength.</span>
+            </h1>
+
+            <p class="description">
+                Access your SheSafe account and stay connected
+                with the tools and resources that help you stay safe.
+            </p>
+
+            <div class="benefits">
+
+                <div class="benefit">
+                    <div class="benefit-icon">🛡️</div>
+                    <p>Personal Safety Resources</p>
+                </div>
+
+                <div class="benefit">
+                    <div class="benefit-icon">👥</div>
+                    <p>Manage Trusted Contacts</p>
+                </div>
+
+                <div class="benefit">
+                    <div class="benefit-icon">🚨</div>
+                    <p>Quick Emergency Access</p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <!-- RIGHT SIDE -->
+    <div class="login-box">
+
+        <div class="form-container">
+
+            <a href="index.html" class="mobile-logo">
+                <span>✦</span> SheShied
+            </a>
+
+            <p class="form-label">LOGIN</p>
+
+            <h2>Welcome Back 🌸</h2>
+
+            <p class="form-subtitle">
+                Login to access your SheShied dashboard.
+            </p>
+
+            <form id="loginForm">
+
+                <!-- PHONE -->
+                <div class="input-group">
+
+                    <label for="phone">Phone Number</label>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        placeholder="Enter your phone number"
+                        maxlength="10"
+                        inputmode="numeric"
+                    >
+
+                    <small id="phoneError"></small>
+                </div>
+
+
+                <!-- PASSWORD -->
+                <div class="input-group">
+
+                    <label for="password">Password</label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Enter your password"
+                    >
+
+                    <small id="passwordError"></small>
+                </div>
+
+
+                <!-- LIVE PHOTO -->
+                <div class="input-group">
+
+                    <label>Live Photo </label>
+
+                    <div class="camera-box">
+
+                        <video id="cameraPreview" autoplay playsinline  hidden> </video>
+
+                        <img id="photoPreview" alt="Captured live photo" hidden >
+
+                        <canvas id="photoCanvas" hidden></canvas>
+
+                        <p id="cameraMessage">📷 Capture your live photo </p>
+
+                    </div>
+
+                    <div class="camera-buttons">
+
+                        <button type="button" id="startCamera" class="camera-button"> Open Camera </button>
+
+                        <button type="button" id="capturePhoto"  class="camera-button" disabled>
+                            Capture Photo  </button>
+
+                    </div>
+
+                    <small id="cameraError"></small>
+
+                </div>
+
+
+                <!-- OPTIONS -->
+                <div class="login-options">
+
+                    <label>
+                        <input type="checkbox" id="remember">
+                        Remember me
+                    </label>
+
+                    <a href="forget.html">Forgot Password?</a>
+
+                </div>
+
+
+                <!-- LOGIN -->
+                <button type="submit" class="login-button">
+                    Login
+                </button>
+
+            </form>
+
+
+            <!-- REGISTER -->
+            <p class="register-text">
+                New to SheSafe?
+                <a href="register.html">Register first</a>
+            </p>
+
+            <a href="index.html" class="back-home">
+                ← Back to Home
+            </a>
+
+        </div>
+    </div>
+
+</div>
+
+<script src="login.js"></script>
+
+</body>
+</html>

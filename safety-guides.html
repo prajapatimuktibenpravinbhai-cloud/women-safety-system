@@ -1,0 +1,357 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Safety Guides | Woman Safety</title>
+
+    <link rel="stylesheet" href="safety-guides.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="header">
+
+        <div class="logo">
+            Woman<span>Safety</span>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="safety-tips.html">Safety Tips</a>
+            <a href="women-rights.html">Women Rights</a>
+            <a href="safety-resources.html">Resources</a>
+            <a href="safety-guides.html" class="active">Safety Guides</a>
+        </nav>
+
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <h1>Safety Guides</h1>
+
+        <p>
+            Simple step-by-step guides to help you stay
+            prepared and make safer decisions.
+        </p>
+
+    </section>
+
+
+    <!-- Guides Section -->
+    <section class="guides-section">
+
+        <h2>Useful Safety Guides</h2>
+
+        <p class="intro">
+            Explore these simple guides to learn what you
+            can do in different safety situations.
+        </p>
+
+
+        <div class="guides-container">
+
+
+            <!-- Guide 1 -->
+            <div class="guide-card">
+
+                <div class="icon">🚨</div>
+
+                <h3>Emergency Guide</h3>
+
+                <p>
+                    Learn what to do when you are facing
+                    an emergency situation.
+                </p>
+
+                <button onclick="showGuide('emergency')">
+                    View Guide
+                </button>
+
+                <div id="emergency" class="extra-info">
+
+                    <strong>Step 1:</strong> Stay as calm as possible.<br><br>
+
+                    <strong>Step 2:</strong> Move to a safer place if possible.<br><br>
+
+                    <strong>Step 3:</strong> Contact emergency services or a trusted person.<br><br>
+
+                    <strong>Step 4:</strong> Share your location if it is safe to do so.
+
+                </div>
+
+            </div>
+
+
+            <!-- Guide 2 -->
+            <div class="guide-card">
+
+                <div class="icon">📍</div>
+
+                <h3>Location Sharing Guide</h3>
+
+                <p>
+                    Learn how to share your location safely
+                    with someone you trust.
+                </p>
+
+                <button onclick="showGuide('location')">
+                    View Guide
+                </button>
+
+                <div id="location" class="extra-info">
+
+                    <strong>Step 1:</strong> Open your trusted map or messaging app.<br><br>
+
+                    <strong>Step 2:</strong> Select the location-sharing option.<br><br>
+
+                    <strong>Step 3:</strong> Choose a trusted contact.<br><br>
+
+                    <strong>Step 4:</strong> Stop sharing when it is no longer needed.
+
+                </div>
+
+            </div>
+
+
+            <!-- Guide 3 -->
+            <div class="guide-card">
+
+                <div class="icon">🚌</div>
+
+                <h3>Travel Safety Guide</h3>
+
+                <p>
+                    Follow simple steps to make your
+                    travel safer and more organised.
+                </p>
+
+                <button onclick="showGuide('travel')">
+                    View Guide
+                </button>
+
+                <div id="travel" class="extra-info">
+
+                    <strong>Step 1:</strong> Plan your route before travelling.<br><br>
+
+                    <strong>Step 2:</strong> Prefer reliable transportation.<br><br>
+
+                    <strong>Step 3:</strong> Inform a trusted person about your trip.<br><br>
+
+                    <strong>Step 4:</strong> Keep your phone charged.
+
+                </div>
+
+            </div>
+
+
+            <!-- Guide 4 -->
+            <div class="guide-card">
+
+                <div class="icon">💻</div>
+
+                <h3>Online Safety Guide</h3>
+
+                <p>
+                    Learn simple ways to protect your
+                    personal information online.
+                </p>
+
+                <button onclick="showGuide('online')">
+                    View Guide
+                </button>
+
+                <div id="online" class="extra-info">
+
+                    <strong>Step 1:</strong> Use strong passwords.<br><br>
+
+                    <strong>Step 2:</strong> Never share OTPs or passwords.<br><br>
+
+                    <strong>Step 3:</strong> Check links before opening them.<br><br>
+
+                    <strong>Step 4:</strong> Report suspicious accounts or messages.
+
+                </div>
+
+            </div>
+
+
+            <!-- Guide 5 -->
+            <div class="guide-card">
+
+                <div class="icon">👮</div>
+
+                <h3>Reporting Guide</h3>
+
+                <p>
+                    Learn the basic steps for reporting
+                    an incident to the appropriate authority.
+                </p>
+
+                <button onclick="showGuide('report')">
+                    View Guide
+                </button>
+
+                <div id="report" class="extra-info">
+
+                    <strong>Step 1:</strong> Make sure you are in a safe place.<br><br>
+
+                    <strong>Step 2:</strong> Note important details about the incident.<br><br>
+
+                    <strong>Step 3:</strong> Contact the appropriate authority.<br><br>
+
+                    <strong>Step 4:</strong> Keep copies of relevant information when possible.
+
+                </div>
+
+            </div>
+
+
+            <!-- Guide 6 -->
+            <div class="guide-card">
+
+                <div class="icon">👥</div>
+
+                <h3>Trusted Contacts Guide</h3>
+
+                <p>
+                    Learn how to choose and prepare
+                    trusted emergency contacts.
+                </p>
+
+                <button onclick="showGuide('contacts')">
+                    View Guide
+                </button>
+
+                <div id="contacts" class="extra-info">
+
+                    <strong>Step 1:</strong> Choose people you trust.<br><br>
+
+                    <strong>Step 2:</strong> Save their phone numbers.<br><br>
+
+                    <strong>Step 3:</strong> Tell them how they can support you.<br><br>
+
+                    <strong>Step 4:</strong> Keep the contact information updated.
+
+                </div>
+
+            </div>
+
+
+            <!-- Guide 7 -->
+            <div class="guide-card">
+
+                <div class="icon">🏠</div>
+
+                <h3>Home Safety Guide</h3>
+
+                <p>
+                    Learn simple steps to improve
+                    everyday safety at home.
+                </p>
+
+                <button onclick="showGuide('home')">
+                    View Guide
+                </button>
+
+                <div id="home" class="extra-info">
+
+                    <strong>Step 1:</strong> Keep doors and windows secure.<br><br>
+
+                    <strong>Step 2:</strong> Avoid sharing home details publicly.<br><br>
+
+                    <strong>Step 3:</strong> Keep important contacts accessible.<br><br>
+
+                    <strong>Step 4:</strong> Know where to seek help if needed.
+
+                </div>
+
+            </div>
+
+
+            <!-- Guide 8 -->
+            <div class="guide-card">
+
+                <div class="icon">📱</div>
+
+                <h3>Phone Safety Guide</h3>
+
+                <p>
+                    Learn how to keep your phone,
+                    accounts and personal data safer.
+                </p>
+
+                <button onclick="showGuide('phone')">
+                    View Guide
+                </button>
+
+                <div id="phone" class="extra-info">
+
+                    <strong>Step 1:</strong> Use a screen lock.<br><br>
+
+                    <strong>Step 2:</strong> Keep your phone software updated.<br><br>
+
+                    <strong>Step 3:</strong> Review app permissions regularly.<br><br>
+
+                    <strong>Step 4:</strong> Avoid sharing sensitive information.
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Important Note -->
+    <section class="note">
+
+        <h2>Important</h2>
+
+        <p>
+            These guides provide general safety awareness.
+            In an emergency, seek help from appropriate
+            emergency services or a trusted person.
+        </p>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 Woman Safety. Stay Safe • Stay Aware.
+        </p>
+
+    </footer>
+
+
+    <script>```javascript
+function showGuide(id) {
+
+    let guide = document.getElementById(id);
+
+    if (guide.style.display === "block") {
+
+        guide.style.display = "none";
+
+    } else {
+
+        guide.style.display = "block";
+    }
+}
+```
+</script>
+
+</body>
+
+</html>
+```

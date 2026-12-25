@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Safety Tips | Woman Safety</title>
+
+    <link rel="stylesheet" href="safety-tips.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="header">
+        <div class="logo">
+            She<span>Shied</span>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="safety-tips.html" class="active">Safety Tips</a>
+            <a href="women-right.html">Women Rights</a>
+            <a href="safety-resources.html">Resources</a>
+            <a href="safety-guides.html">Safety Guides</a>
+        </nav>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Safety Tips</h1>
+
+        <p>
+            Simple safety tips to help women stay aware,
+            prepared and confident in everyday situations.
+        </p>
+    </section>
+
+
+    <!-- Safety Tips -->
+    <section class="tips-section">
+
+        <h2>Stay Safe, Stay Aware</h2>
+
+        <div class="tips-container">
+
+            <!-- Card 1 -->
+            <div class="tip-card">
+                <div class="icon">🚶‍♀️</div>
+
+                <h3>Stay Alert While Walking</h3>
+
+                <p>
+                    Stay aware of your surroundings when walking,
+                    especially in quiet or unfamiliar areas.
+                </p>
+
+                <button onclick="showTip('walking')">
+                    Read More
+                </button>
+
+                <div id="walking" class="extra-tip">
+                    Avoid using your phone continuously while walking
+                    and stay aware of people and vehicles around you.
+                </div>
+            </div>
+
+
+            <!-- Card 2 -->
+            <div class="tip-card">
+                <div class="icon">🌙</div>
+
+                <h3>Night Travel Safety</h3>
+
+                <p>
+                    Plan your route before travelling and prefer
+                    familiar and well-lit places.
+                </p>
+
+                <button onclick="showTip('night')">
+                    Read More
+                </button>
+
+                <div id="night" class="extra-tip">
+                    Inform someone you trust about your travel plans
+                    and use reliable transportation.
+                </div>
+            </div>
+
+
+            <!-- Card 3 -->
+            <div class="tip-card">
+                <div class="icon">📱</div>
+
+                <h3>Phone & Digital Safety</h3>
+
+                <p>
+                    Protect your personal information and use
+                    strong passwords for your accounts.
+                </p>
+
+                <button onclick="showTip('digital')">
+                    Read More
+                </button>
+
+                <div id="digital" class="extra-tip">
+                    Do not share passwords, OTPs or sensitive
+                    personal information with unknown people.
+                </div>
+            </div>
+
+
+            <!-- Card 4 -->
+            <div class="tip-card">
+                <div class="icon">🚌</div>
+
+                <h3>Public Transport Safety</h3>
+
+                <p>
+                    Stay aware of your surroundings while travelling
+                    by bus, train or other public transport.
+                </p>
+
+                <button onclick="showTip('transport')">
+                    Read More
+                </button>
+
+                <div id="transport" class="extra-tip">
+                    Keep your belongings secure and prefer trusted
+                    transport services whenever possible.
+                </div>
+            </div>
+
+
+            <!-- Card 5 -->
+            <div class="tip-card">
+                <div class="icon">🏠</div>
+
+                <h3>Home Safety</h3>
+
+                <p>
+                    Keep doors and windows secure and be careful
+                    when allowing unknown people into your home.
+                </p>
+
+                <button onclick="showTip('home')">
+                    Read More
+                </button>
+
+                <div id="home" class="extra-tip">
+                    Keep emergency contacts easily accessible
+                    and avoid sharing your home details publicly.
+                </div>
+            </div>
+
+
+            <!-- Card 6 -->
+            <div class="tip-card">
+                <div class="icon">👥</div>
+
+                <h3>Meeting New People</h3>
+
+                <p>
+                    Be careful when meeting someone you have
+                    only interacted with online.
+                </p>
+
+                <button onclick="showTip('people')">
+                    Read More
+                </button>
+
+                <div id="people" class="extra-tip">
+                    Choose a public place and let a trusted person
+                    know where you are going.
+                </div>
+            </div>
+
+
+            <!-- Card 7 -->
+            <div class="tip-card">
+                <div class="icon">📍</div>
+
+                <h3>Location Safety</h3>
+
+                <p>
+                    Be careful about sharing your live location
+                    and personal address online.
+                </p>
+
+                <button onclick="showTip('location')">
+                    Read More
+                </button>
+
+                <div id="location" class="extra-tip">
+                    Share your location only with people you trust
+                    and review location permissions on your apps.
+                </div>
+            </div>
+
+
+            <!-- Card 8 -->
+            <div class="tip-card">
+                <div class="icon">🚨</div>
+
+                <h3>Emergency Awareness</h3>
+
+                <p>
+                    Know important emergency contacts and
+                    understand where to get help.
+                </p>
+
+                <button onclick="showTip('emergency')">
+                    Read More
+                </button>
+
+                <div id="emergency" class="extra-tip">
+                    Keep important emergency numbers saved and
+                    know how to contact trusted people for help.
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Woman Safety. Stay Safe • Stay Aware • Stay Strong.</p>
+    </footer>
+
+
+    <script>
+javascript
+function showTip(id) {
+
+    let tip = document.getElementById(id);
+
+    if (tip.style.display === "block") {
+        tip.style.display = "none";
+    } else {
+        tip.style.display = "block";
+    }
+}
+
+    </script>
+
+</body>
+</html>

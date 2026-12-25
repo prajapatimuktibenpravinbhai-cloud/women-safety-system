@@ -1,0 +1,198 @@
+
+/* General */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff7fa;
+    color: #333;
+}
+
+
+/* Navbar */
+.header {
+    background-color: #ffffff;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #d63384;
+}
+
+.logo span {
+    color: #333;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-size: 15px;
+}
+
+nav a:hover,
+nav a.active {
+    color: #d63384;
+}
+
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 70px 20px;
+    background: linear-gradient(135deg, #ffe5ef, #fff7fa);
+}
+
+.hero h1 {
+    font-size: 45px;
+    color: #c2185b;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.7;
+    color: #666;
+}
+
+
+/* Section */
+.tips-section {
+    padding: 60px 7%;
+}
+
+.tips-section h2 {
+    text-align: center;
+    font-size: 30px;
+    color: #333;
+    margin-bottom: 40px;
+}
+
+
+/* Cards */
+.tips-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.tip-card {
+    background-color: white;
+    padding: 28px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.tip-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.icon {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.tip-card h3 {
+    color: #c2185b;
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+.tip-card p {
+    color: #666;
+    line-height: 1.6;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+
+/* Button */
+.tip-card button {
+    border: none;
+    background-color: #d63384;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.tip-card button:hover {
+    background-color: #b52a6f;
+}
+
+
+/* Extra Tip */
+.extra-tip {
+    display: none;
+    margin-top: 15px;
+    padding: 12px;
+    background-color: #fff0f5;
+    border-radius: 10px;
+    font-size: 13px;
+    line-height: 1.5;
+    color: #555;
+}
+
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #2d2d2d;
+    color: white;
+    margin-top: 30px;
+}
+
+
+/* Responsive */
+@media (max-width: 1000px) {
+
+    .tips-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    nav {
+        gap: 12px;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .tips-container {
+        grid-template-columns: 1fr;
+    }
+}

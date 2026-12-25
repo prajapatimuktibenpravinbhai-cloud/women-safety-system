@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Create Account - SheSafe</title>
+
+    <link rel="stylesheet" href="register.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="register-page">
+
+    <!-- LEFT SIDE -->
+    <div class="register-info">
+
+        <a href="index.html" class="logo">
+            <span>✦</span> SheShied
+        </a>
+
+        <div class="info-content">
+
+            <p class="label">JOIN SHESAFE</p>
+
+            <h1>
+                Stay Safe.<br>
+                <span>Stay Connected.</span>
+            </h1>
+
+            <p class="description">
+                Create your SheSafe account to access safety resources,
+                manage trusted contacts and stay connected with important
+                safety information.
+            </p>
+
+            <div class="benefits">
+
+                <div class="benefit">
+                    <div class="benefit-icon">🛡️</div>
+                    <p>Personal Safety Resources</p>
+                </div>
+
+                <div class="benefit">
+                    <div class="benefit-icon">👥</div>
+                    <p>Trusted Contact Management</p>
+                </div>
+
+                <div class="benefit">
+                    <div class="benefit-icon">📚</div>
+                    <p>Safety Guides & Awareness</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- RIGHT SIDE -->
+    <div class="register-box">
+
+        <div class="form-container">
+
+            <a href="index.html" class="mobile-logo">
+                <span>✦</span> SheSafe
+            </a>
+
+            <p class="form-label">CREATE ACCOUNT</p>
+
+            <h2>Get Started 🌸</h2>
+
+            <p class="form-subtitle">
+                Create your account and take control of your safety.
+            </p>
+
+
+            <form id="registerForm">
+
+                <!-- FULL NAME -->
+                <div class="input-group">
+
+                    <label for="name">Full Name</label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Enter your full name"
+                        required
+                    >
+
+                    <small id="nameError"></small>
+
+                </div>
+
+
+                <!-- PHONE -->
+                <div class="input-group">
+
+                    <label for="phone">Phone Number</label>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        placeholder="Enter 10-digit phone number"
+                        maxlength="10"
+                        required
+                    >
+
+                    <small id="phoneError"></small>
+
+                </div>
+
+
+<!-- GENDER -->
+<div class="input-group">
+
+    <label>Gender</label>
+
+    <div class="gender-options">
+
+        <label>
+            <input type="radio" name="gender" value="Woman" required>
+            Woman
+        </label>
+
+        <label>
+            <input type="radio" name="gender" value="Man">
+            Man
+        </label>
+
+        <label>
+            <input type="radio" name="gender" value="Other">
+            Other
+        </label>
+
+    </div>
+
+    <small id="genderError"></small>
+
+</div>
+
+
+                <!-- PASSWORD -->
+                <div class="input-group">
+
+                    <label for="password">Password</label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Create a password"
+                        required
+                    >
+
+                    <small id="passwordError"></small>
+
+                </div>
+
+
+                <!-- CONFIRM PASSWORD -->
+                <div class="input-group">
+
+                    <label for="confirmPassword">
+                        Confirm Password
+                    </label>
+
+                    <input
+                        type="password"
+                        id="confirmPassword"
+                        placeholder="Confirm your password"
+                        required
+                    >
+
+                    <small id="confirmPasswordError"></small>
+
+                </div>
+
+                <!-- LIVE PHOTO -->
+                <div class="input-group">
+
+                    <label>Live Photo </label>
+
+                    <div class="camera-box">
+
+                        <video id="cameraPreview" autoplay playsinline  hidden> </video>
+
+                        <img id="photoPreview" alt="Captured live photo" hidden >
+
+                        <canvas id="photoCanvas" hidden></canvas>
+
+                        <p id="cameraMessage">📷 Capture your live photo </p>
+
+                    </div>
+
+                    <div class="camera-buttons">
+
+                        <button type="button" id="startCamera" class="camera-button"> Open Camera </button>
+
+                        <button type="button" id="capturePhoto"  class="camera-button" disabled>
+                            Capture Photo  </button>
+
+                    </div>
+
+                    <small id="cameraError"></small>
+
+                </div>
+
+
+                <!-- TERMS -->
+                <div class="terms">
+
+                    <label>
+                        <input type="checkbox" id="terms" required>
+
+                        I agree to the
+                        <a href="#">Terms & Privacy Policy</a>
+                    </label>
+
+                    <small id="termsError"></small>
+
+                </div>
+
+
+                <button type="submit" class="register-button">
+                    Create Account
+                </button>
+
+            </form>
+
+
+            <!-- LOGIN LINK -->
+            <p class="login-text">
+                Already have an account?
+                <a href="login.html">Login</a>
+            </p>
+
+
+            <a href="index.html" class="back-home">
+                ← Back to Home
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script src="register.js"></script>
+
+</body>
+</html>

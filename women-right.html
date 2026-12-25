@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Women Rights | Woman Safety</title>
+
+    <link rel="stylesheet" href="women-rights.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="header">
+
+        <div class="logo">
+            She<span>Shied</span>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="safety-tips.html">Safety Tips</a>
+            <a href="women-right.html" class="active">Women Rights</a>
+            <a href="safety-resources.html">Resources</a>
+            <a href="safety-guides.html">Safety Guides</a>
+        </nav>
+
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <h1>Women Rights</h1>
+
+        <p>
+            Know your rights, understand your options,
+            and stay informed about safety and legal support.
+        </p>
+
+    </section>
+
+
+    <!-- Rights Section -->
+    <section class="rights-section">
+
+        <h2>Know Your Rights</h2>
+
+        <p class="intro">
+            Awareness of basic rights can help women understand
+            where to seek information and support when needed.
+        </p>
+
+
+        <div class="rights-container">
+
+
+            <!-- Card 1 -->
+            <div class="right-card">
+
+                <div class="icon">⚖️</div>
+
+                <h3>Right to Equality</h3>
+
+                <p>
+                    Women have the right to equal treatment and
+                    protection under the law.
+                </p>
+
+                <button onclick="showRight('equality')">
+                    Learn More
+                </button>
+
+                <div id="equality" class="extra-info">
+                    Equality means women should not face
+                    discrimination based on gender in situations
+                    protected by law.
+                </div>
+
+            </div>
+
+
+            <!-- Card 2 -->
+            <div class="right-card">
+
+                <div class="icon">💼</div>
+
+                <h3>Workplace Rights</h3>
+
+                <p>
+                    Women have rights related to safety,
+                    dignity and protection at the workplace.
+                </p>
+
+                <button onclick="showRight('workplace')">
+                    Learn More
+                </button>
+
+                <div id="workplace" class="extra-info">
+                    Employees can seek information and support
+                    regarding workplace harassment and
+                    discrimination under applicable laws.
+                </div>
+
+            </div>
+
+
+            <!-- Card 3 -->
+            <div class="right-card">
+
+                <div class="icon">🚫</div>
+
+                <h3>Protection from Harassment</h3>
+
+                <p>
+                    Women have legal protections against
+                    harassment and inappropriate behaviour.
+                </p>
+
+                <button onclick="showRight('harassment')">
+                    Learn More
+                </button>
+
+                <div id="harassment" class="extra-info">
+                    If harassment occurs, a person can seek help
+                    from appropriate authorities or support
+                    organisations.
+                </div>
+
+            </div>
+
+
+            <!-- Card 4 -->
+            <div class="right-card">
+
+                <div class="icon">🏠</div>
+
+                <h3>Protection from Domestic Violence</h3>
+
+                <p>
+                    Women can seek legal protection and support
+                    in situations involving domestic violence.
+                </p>
+
+                <button onclick="showRight('domestic')">
+                    Learn More
+                </button>
+
+                <div id="domestic" class="extra-info">
+                    Support and legal remedies may be available
+                    depending on the situation and applicable law.
+                </div>
+
+            </div>
+
+
+            <!-- Card 5 -->
+            <div class="right-card">
+
+                <div class="icon">👮</div>
+
+                <h3>Right to Report</h3>
+
+                <p>
+                    Women can report incidents and seek assistance
+                    from the appropriate authorities.
+                </p>
+
+                <button onclick="showRight('report')">
+                    Learn More
+                </button>
+
+                <div id="report" class="extra-info">
+                    Keep relevant information or documents when
+                    possible and contact the appropriate authority
+                    for assistance.
+                </div>
+
+            </div>
+
+
+            <!-- Card 6 -->
+            <div class="right-card">
+
+                <div class="icon">👩‍⚖️</div>
+
+                <h3>Legal Aid</h3>
+
+                <p>
+                    Eligible people may be able to receive
+                    legal assistance through legal aid services.
+                </p>
+
+                <button onclick="showRight('legal')">
+                    Learn More
+                </button>
+
+                <div id="legal" class="extra-info">
+                    Legal aid services can provide information
+                    and assistance according to eligibility
+                    and applicable rules.
+                </div>
+
+            </div>
+
+
+            <!-- Card 7 -->
+            <div class="right-card">
+
+                <div class="icon">💰</div>
+
+                <h3>Property & Inheritance Rights</h3>
+
+                <p>
+                    Women may have rights related to property
+                    and inheritance under applicable laws.
+                </p>
+
+                <button onclick="showRight('property')">
+                    Learn More
+                </button>
+
+                <div id="property" class="extra-info">
+                    Property and inheritance rights can depend
+                    on the applicable personal and statutory laws.
+                </div>
+
+            </div>
+
+
+            <!-- Card 8 -->
+            <div class="right-card">
+
+                <div class="icon">📄</div>
+
+                <h3>Right to Information</h3>
+
+                <p>
+                    Women can seek information about available
+                    services, procedures and support systems.
+                </p>
+
+                <button onclick="showRight('information')">
+                    Learn More
+                </button>
+
+                <div id="information" class="extra-info">
+                    Knowing where to find reliable information
+                    can help in making informed decisions.
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Important Note -->
+    <section class="note">
+
+        <h2>Important</h2>
+
+        <p>
+            This page provides general awareness information.
+            Laws and procedures can change, so for legal matters,
+            verify information through official government or
+            legal-aid sources.
+        </p>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 Woman Safety. Stay Safe • Know Your Rights.
+        </p>
+
+    </footer>
+
+
+    <script src="women-rights.js"></script>
+
+</body>
+</html>
